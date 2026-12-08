@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090d0b">
+<title>Awowole Uthman | Statistics &amp; ML</title>
+<meta name="claude:search" content="Dark single-page personal portfolio for Awowole Uthman, a statistics and machine learning student. Sections for about, skills, projects, leadership, certifications and contact, with placeholder text to be replaced. Resembles a developer or data science portfolio with a near-black green theme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#090d0b;--card:#0f1612;--line:#1e2a23;--ink:#eaf1ec;--muted:#8b9b91;--accent:#3ddc97;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 Inter,system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3{margin:0;line-height:1.1;font-weight:800}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 20px;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .logo{font-weight:800;font-size:20px;text-decoration:none}
+nav .logo span,.accent{color:var(--accent)}
+nav .links{display:flex;gap:18px;font-size:14px;overflow-x:auto}
+nav .links a{text-decoration:none;color:var(--muted);white-space:nowrap}
+nav .cv{border:1px solid var(--accent);color:var(--accent);padding:6px 14px;border-radius:99px;text-decoration:none;font-size:14px;white-space:nowrap}
+main{max-width:1060px;margin:0 auto;padding:0 20px}
+section{padding:72px 0;border-bottom:1px solid var(--line)}
+.label{color:var(--accent);font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+h2{font-size:clamp(30px,5vw,46px);margin-bottom:16px}
+.sub{color:var(--muted);max-width:60ch;margin:0 0 32px}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:56px 0}
+.badge{display:inline-block;border:1px solid var(--line);background:var(--card);padding:6px 14px;border-radius:99px;font-size:12px;letter-spacing:.08em;margin-bottom:20px}
+.hero small{color:var(--muted);letter-spacing:.12em;font-size:13px}
+.hero h1{font-size:clamp(44px,9vw,84px);letter-spacing:-.03em;margin:8px 0 10px}
+.hero h3{font-size:20px;font-weight:500;color:var(--muted);margin-bottom:14px}
+.hero p{color:var(--muted);max-width:50ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 16px}
+.btn{padding:12px 22px;border-radius:99px;border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:15px}
+.btn.main{background:var(--accent);color:#04120b;border-color:var(--accent)}
+.socials{display:flex;gap:18px;font-size:14px;color:var(--muted)}
+.photo,.pimg{background:var(--card);border:1px dashed var(--line);border-radius:16px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:14px;text-align:center;padding:12px}
+.photo{aspect-ratio:4/5;max-width:380px;justify-self:end;width:100%}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card b{display:block}
+.card small{color:var(--muted);font-size:12px;letter-spacing:.1em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.num{color:var(--accent);font-weight:600;font-size:14px}
+.card h3{font-size:20px;margin:6px 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tags span{border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-size:13px;color:var(--muted)}
+.card p{color:var(--muted);margin:0 0 8px}
+.pimg{height:150px;margin-bottom:16px}
+.metric{color:var(--accent);font-weight:600}
+.plinks{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin-top:10px}
+.plinks a{color:var(--accent)}
+.feat{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.feat .pimg{height:220px;margin:0}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:40px 20px}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.photo{justify-self:start}.feat{grid-template-columns:1fr}nav .cv{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav>
+<a class="logo" href="#home">UTHMAN<span>.</span></a>
+<div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#leadership">Leadership</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div>
+<a class="cv" href="#">My Resume ↗</a>
+</nav>
+<main>
+<section id="home" class="hero" style="border:0">
+<div>
+<span class="badge">[OPEN TO INTERNSHIP &amp; RESEARCH OPPORTUNITIES]</span><br>
+<small>HELLO, I’M</small>
+<h1>Awowole Uthman<span class="accent">.</span></h1>
+<h3>Statistics · Machine Learning</h3>
+<p>[Write one or two sentences about what you build and the problems you like to solve.]</p>
+<div class="btns"><a class="btn main" href="#projects">Explore My Work ↗</a><a class="btn" href="#">Download CV ↓</a></div>
+<div class="socials"><a href="#">GitHub ↗</a><a href="#">LinkedIn ↗</a><a href="#">Email ↗</a></div>
+</div>
+<div class="photo">[Your portrait photo goes here]</div>
+</section>
+
+<section id="about">
+<div class="label">01 / About me</div>
+<h2>[Your headline, e.g. Where Statistics meets Intelligence.]</h2>
+<p class="sub">[Paragraph 1: your school, level and interests.]</p>
+<p class="sub">[Paragraph 2: your skills and what you combine them to do.]</p>
+<p class="sub">[Paragraph 3: what you want to explore next.]</p>
+<div class="facts">
+<div class="card"><small>EDUCATION</small><b>[Degree]</b>[University]</div>
+<div class="card"><small>PRIMARY FOCUS</small><b>[Focus area]</b></div>
+<div class="card"><small>INTERESTS</small><b>[Your interests]</b></div>
+<div class="card"><small>LOCATION</small><b>[Country]</b></div>
+</div>
+</section>
+
+<section id="skills">
+<div class="label">02 / Technical expertise</div>
+<h2>Tools I use to build.</h2>
+<p class="sub">[One sentence about how you use these skills.]</p>
+<div class="grid">
+<div class="card"><span class="num">01</span><h3>Programming &amp; Data</h3><div class="tags"><span>Python</span><span>R</span><span>[Add]</span></div></div>
+<div class="card"><span class="num">02</span><h3>Machine Learning</h3><div class="tags"><span>Scikit-learn</span><span>[Add]</span></div></div>
+<div class="card"><span class="num">03</span><h3>Deep Learning &amp; AI</h3><div class="tags"><span>[Add]</span></div></div>
+<div class="card"><span class="num">04</span><h3>Deployment &amp; Development</h3><div class="tags"><span>Git &amp; GitHub</span><span>[Add]</span></div></div>
+<div class="card"><span class="num">05</span><h3>Analytics &amp; Visualization</h3><div class="tags"><span>[Add]</span></div></div>
+</div>
+</section>
+
+<section id="projects">
+<div class="label">03 / Selected work</div>
+<h2>Projects built to solve problems.</h2>
+<p class="sub">[One sentence introducing your projects.]</p>
+<div class="grid">
+<div class="card feat">
+<div class="pimg">[Project 1 screenshot]</div>
+<div><span class="num">01 — FEATURED</span><h3>[Project name]</h3><p>[What the project does, in two sentences.]</p><div class="tags"><span>[Tool]</span><span>[Tool]</span></div><div class="metric">[Result, e.g. R²: 0.00]</div><div class="plinks"><a href="#">GitHub ↗</a><a href="#">Live Application ↗</a></div></div>
+</div>
+<div class="card"><span class="num">02</span><h3>[Project name]</h3><p>[What the project does.]</p><div class="tags"><span>[Tool]</span><span>[Tool]</span></div><div class="metric">[Result]</div><div class="plinks"><a href="#">GitHub ↗</a></div></div>
+<div class="card"><span class="num">03</span><h3>[Project name]</h3><p>[What the project does.]</p><div class="tags"><span>[Tool]</span><span>[Tool]</span></div><div class="metric">[Result]</div><div class="plinks"><a href="#">GitHub ↗</a></div></div>
+<div class="card"><span class="num">04</span><h3>[Project name]</h3><p>[What the project does.]</p><div class="tags"><span>[Tool]</span><span>[Tool]</span></div><div class="metric">[Result]</div><div class="plinks"><a href="#">GitHub ↗</a></div></div>
+<div class="card"><span class="num">05</span><h3>[Project name]</h3><p>[What the project does.]</p><div class="tags"><span>[Tool]</span><span>[Tool]</span></div><div class="metric">[Result]</div><div class="plinks"><a href="#">GitHub ↗</a></div></div>
+<div class="card"><span class="num">06</span><h3>[Project name]</h3><p>[What the project does.]</p><div class="tags"><span>[Tool]</span><span>[Tool]</span></div><div class="metric">[Result]</div><div class="plinks"><a href="#">GitHub ↗</a></div></div>
+</div>
+</section>
+
+<section id="leadership">
+<div class="label">04 / Leadership &amp; community</div>
+<h2>Building beyond technology.</h2>
+<div class="grid" style="margin-top:28px">
+<div class="card"><span class="num">01</span><small style="display:block;color:var(--muted)">[CATEGORY]</small><h3>[Role or initiative]</h3><p>[What you did and the impact.]</p></div>
+<div class="card"><span class="num">02</span><small style="display:block;color:var(--muted)">[CATEGORY]</small><h3>[Role or initiative]</h3><p>[What you did and the impact.]</p></div>
+<div class="card"><span class="num">03</span><small style="display:block;color:var(--muted)">[CATEGORY]</small><h3>[Role or initiative]</h3><p>[What you did and the impact.]</p></div>
+</div>
+</section>
+
+<section id="certifications">
+<div class="label">05 / Continuous learning</div>
+<h2>Certifications &amp; learning.</h2>
+<p class="sub">[One sentence about your learning.]</p>
+<div class="grid">
+<div class="card"><div class="pimg">[Certificate image]</div><h3>[Certificate title]</h3><p>[Issuing organization]</p></div>
+<div class="card"><div class="pimg">[Certificate image]</div><h3>[Certificate title]</h3><p>[Issuing organization]</p></div>
+<div class="card"><div class="pimg">[Certificate image]</div><h3>[Certificate title]</h3><p>[Issuing organization]</p></div>
+<div class="card"><div class="pimg">[Certificate image]</div><h3>[Certificate title]</h3><p>[Issuing organization]</p></div>
+</div>
+</section>
+
+<section id="contact" style="border:0">
+<div class="label">06 / Let’s connect</div>
+<h2>Let’s build something meaningful.</h2>
+<p class="sub">[One or two sentences about what you’re open to.]</p>
+<div class="btns"><a class="btn main" href="mailto:you@example.com">Get in Touch ↗</a><a class="btn" href="#">GitHub ↗</a><a class="btn" href="#">LinkedIn ↗</a><a class="btn" href="#">Resume ↗</a></div>
+</section>
+</main>
+<footer><b>UTHMAN<span class="accent">.</span></b><br>[Your tagline]<br>© 2026 Awowole Uthman. All rights reserved.</footer>
+</body>
+</html>
