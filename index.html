@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
 <style>
 :root{color-scheme:dark;--bg:#0a0d16;--card:#111626;--line:#212a42;--ink:#eef1fa;--muted:#8f9ab8;--accent:#f2b84b;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -61,6 +62,11 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:40px 20px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .cvmenu{order:3;position:relative}.cvmenu summary{list-style:none;cursor:pointer}.cvmenu summary::-webkit-details-marker{display:none}.cvlist{position:absolute;right:0;top:calc(100% + 8px);min-width:190px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;z-index:20}.cvlist a{display:block;padding:10px 14px;border-radius:8px;text-decoration:none;font-size:14px}.cvlist a:hover{background:var(--line)}
 @media (max-width:760px){.cvmenu{order:2}}
+.js .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}.js .reveal.in{opacity:1;transform:none}
+nav .links a{transition:color .2s}nav .links a.active{color:var(--accent)}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+.tabs{display:flex;gap:8px;margin:0 0 24px}.tab{background:none;border:1px solid var(--line);color:var(--muted);padding:10px 22px;border-radius:99px;font:inherit;font-weight:700;cursor:pointer}.tab.on{background:var(--accent);color:#070a16;border-color:var(--accent)}.panel[hidden]{display:none}
+.copy{margin-left:10px;background:none;border:1px solid var(--line);color:var(--accent);border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
 </style>
 </head>
 <body>
@@ -77,7 +83,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:40px 20px}
 <h3>Applied Statistician <span class="accent">·</span> Data Scientist</h3>
 <p>I’m an applied statistician who turns data into clear, reliable answers. I design studies, clean and analyze data, and build models that support decisions in research and industry.</p>
 <div class="btns"><a class="btn main" href="mailto:usmanawowole@gmail.com">Hire Me ↗</a><a class="btn" href="#research">View Projects ↓</a></div>
-<div class="socials"><a href="https://github.com/Awowole">GitHub ↗</a><a href="#">Upwork ↗</a><a href="https://www.linkedin.com/in/uthman-awowole">LinkedIn ↗</a><a href="mailto:usmanawowole@gmail.com">Email ↗</a></div>
+<div class="socials"><a href="https://github.com/Awowole">GitHub ↗</a><a href="https://www.upwork.com/freelancers/~01139a99277c1d26b2" target="_blank" rel="noopener">Upwork ↗</a><a href="https://www.linkedin.com/in/uthman-awowole">LinkedIn ↗</a><a href="mailto:usmanawowole@gmail.com">Email ↗</a></div>
 </div>
 <div class="photo" style="position:relative;overflow:hidden">[Your portrait photo goes here]<img src="profile.jpg" alt="Portrait of Awowole, Uthman B." onerror="this.style.display='none'" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
 </section>
@@ -121,30 +127,28 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:40px 20px}
 </div>
 </section>
 
-<section id="research">
-<div class="label">04 / Research projects</div>
-<h2>Research and academic analysis.</h2>
-<p class="sub">[One sentence: analyses of published research, study design and statistical methods you have practiced.]</p>
+<section id="projects">
+<div class="label">04 / Projects</div>
+<h2>Selected work.</h2>
+<div class="tabs"><button type="button" class="tab on" data-tab="research">Research</button><button type="button" class="tab" data-tab="industry">Industry</button></div>
+<div id="research" class="panel"><p class="sub">[One sentence: analyses of published research, study design and statistical methods you have practiced.]</p>
 <div class="grid">
 <div class="card"><span class="num">01</span><h3>[Research project title]</h3><p>[Analysis of a published study or research question: the data, the method and what you found.]</p><div class="tags"><span>[Tool]</span><span>[Tool]</span></div><div class="metric">[Key result]</div><div class="plinks"><a href="#">GitHub ↗</a><a href="#">Report ↗</a></div></div>
 <div class="card"><span class="num">02</span><h3>[Research project title]</h3><p>[Analysis of a published study or research question: the data, the method and what you found.]</p><div class="tags"><span>[Tool]</span><span>[Tool]</span></div><div class="metric">[Key result]</div><div class="plinks"><a href="#">GitHub ↗</a><a href="#">Report ↗</a></div></div>
 <div class="card"><span class="num">03</span><h3>[Research project title]</h3><p>[Analysis of a published study or research question: the data, the method and what you found.]</p><div class="tags"><span>[Tool]</span><span>[Tool]</span></div><div class="metric">[Key result]</div><div class="plinks"><a href="#">GitHub ↗</a><a href="#">Report ↗</a></div></div>
 </div>
-</section>
-
-<section id="industry">
-<div class="label">05 / Industry projects</div>
-<h2>Business and industry analytics.</h2>
-<p class="sub">[One sentence: real-world business problems such as e-commerce, forecasting and customer analytics.]</p>
+</div>
+<div id="industry" class="panel" hidden><p class="sub">[One sentence: real-world business problems such as e-commerce, forecasting and customer analytics.]</p>
 <div class="grid">
 <div class="card"><span class="num">01</span><h3>[Industry project title]</h3><p>[Business problem, e.g. e-commerce sales or customer data: the method and the outcome.]</p><div class="tags"><span>[Tool]</span><span>[Tool]</span></div><div class="metric">[Key result]</div><div class="plinks"><a href="#">GitHub ↗</a><a href="#">Report ↗</a></div></div>
 <div class="card"><span class="num">02</span><h3>[Industry project title]</h3><p>[Business problem, e.g. e-commerce sales or customer data: the method and the outcome.]</p><div class="tags"><span>[Tool]</span><span>[Tool]</span></div><div class="metric">[Key result]</div><div class="plinks"><a href="#">GitHub ↗</a><a href="#">Report ↗</a></div></div>
 <div class="card"><span class="num">03</span><h3>[Industry project title]</h3><p>[Business problem, e.g. e-commerce sales or customer data: the method and the outcome.]</p><div class="tags"><span>[Tool]</span><span>[Tool]</span></div><div class="metric">[Key result]</div><div class="plinks"><a href="#">GitHub ↗</a><a href="#">Report ↗</a></div></div>
 </div>
+</div>
 </section>
 
 <section id="publications">
-<div class="label">06 / Publications</div>
+<div class="label">05 / Publications</div>
 <h2>Published work.</h2>
 <p class="sub">[One sentence about your research and publications.]</p>
 <div class="grid">
@@ -154,7 +158,7 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:40px 20px}
 </section>
 
 <section id="certifications">
-<div class="label">07 / Continuous learning</div>
+<div class="label">06 / Continuous learning</div>
 <h2>Certifications &amp; learning.</h2>
 <p class="sub">[One sentence about your learning.]</p>
 <div class="grid">
@@ -166,13 +170,46 @@ footer{text-align:center;color:var(--muted);font-size:14px;padding:40px 20px}
 </section>
 
 <section id="contact" style="border:0">
-<div class="label">08 / Let’s connect</div>
+<div class="label">07 / Let’s connect</div>
 <h2>Let’s build something meaningful.</h2>
 <p class="sub">I’m open to remote, onsite and freelance roles, research collaborations and projects where statistics can make a real impact.</p>
-<p class="sub" style="color:var(--ink)">Email: <a href="mailto:usmanawowole@gmail.com" style="color:var(--accent)">usmanawowole@gmail.com</a><br>Phone: <a href="tel:+2349065231136" style="color:var(--accent)">+234 906 523 1136</a></p>
-<div class="btns"><a class="btn main" href="mailto:usmanawowole@gmail.com">Get in Touch ↗</a><a class="btn" href="https://github.com/Awowole">GitHub ↗</a><a class="btn" href="https://www.linkedin.com/in/uthman-awowole">LinkedIn ↗</a><a class="btn" href="#">Upwork ↗</a></div>
+<p class="sub" style="color:var(--ink)">Email: <a href="mailto:usmanawowole@gmail.com" style="color:var(--accent)">usmanawowole@gmail.com</a><button type="button" class="copy" data-copy="usmanawowole@gmail.com">Copy</button><br>Phone: <a href="tel:+2349065231136" style="color:var(--accent)">+234 906 523 1136</a></p>
+<div class="btns"><a class="btn main" href="mailto:usmanawowole@gmail.com">Get in Touch ↗</a><a class="btn" href="https://github.com/Awowole">GitHub ↗</a><a class="btn" href="https://www.linkedin.com/in/uthman-awowole">LinkedIn ↗</a><a class="btn" href="https://www.upwork.com/freelancers/~01139a99277c1d26b2" target="_blank" rel="noopener">Upwork ↗</a></div>
 </section>
 </main>
 <footer><b>UTHMAN<span class="accent">.</span></b><br>[Your tagline]<br>© 2026 Awowole, Uthman B. All rights reserved.</footer>
+<script>
+(function(){
+var els=document.querySelectorAll('section:not(.hero) .label,section:not(.hero) h2,section:not(.hero) .sub,.card');
+if(!('IntersectionObserver' in window)){return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+els.forEach(function(el,i){el.classList.add('reveal');if(el.classList.contains('card')){el.style.transitionDelay=(Array.prototype.indexOf.call(el.parentNode.children,el)%3)*80+'ms'}io.observe(el)});
+var links=document.querySelectorAll('nav .links a'),map={};
+links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove('active')});var a=map[e.target.id==='projects'?(window.__tab||'research'):e.target.id];if(a){a.classList.add('active')}}})},{rootMargin:'-35% 0px -60% 0px'});
+document.querySelectorAll('section[id]').forEach(function(sec){so.observe(sec)});
+})();
+</script>
+<script>
+(function(){
+var tabs=document.querySelectorAll('.tab'),links=document.querySelectorAll('nav .links a');
+function show(t,scroll){
+window.__tab=t;
+tabs.forEach(function(b){b.classList.toggle('on',b.dataset.tab===t)});
+['research','industry'].forEach(function(id){document.getElementById(id).hidden=(id!==t)});
+links.forEach(function(a){a.classList.remove('active');if(a.getAttribute('href')==='#'+t){a.classList.add('active')}});
+if(scroll){document.getElementById('projects').scrollIntoView({behavior:'smooth'})}
+}
+tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.tab,false)})});
+links.forEach(function(a){var h=a.getAttribute('href');if(h==='#research'||h==='#industry'){a.addEventListener('click',function(e){e.preventDefault();show(h.slice(1),true)})}});
+if(location.hash==='#industry'){show('industry',false)}
+document.querySelectorAll('.copy').forEach(function(b){b.addEventListener('click',function(){
+var t=b.dataset.copy;
+function done(){var o=b.textContent;b.textContent='Copied ✓';setTimeout(function(){b.textContent=o},1500)}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fb(t);done()})}else{fb(t);done()}
+});});
+function fb(t){var x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(x)}
+})();
+</script>
 </body>
 </html>
