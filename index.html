@@ -57,15 +57,17 @@ h2{font-size:clamp(26px,4.4vw,38px);margin-bottom:16px}
 .feat{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
 .feat .pimg{height:220px;margin:0}
 footer{text-align:center;color:var(--muted);font-size:14px;padding:40px 20px}
-@media (max-width:760px){nav .links{order:3;width:100%;padding-bottom:4px}nav .cv{order:2}.hero{grid-template-columns:1fr}.photo{justify-self:start}.feat{grid-template-columns:1fr}.btns .btn{width:100%}}
+@media (max-width:760px){nav .links{order:3;width:100%;padding-bottom:4px}.cvmenu{order:2}.hero{grid-template-columns:1fr}.photo{justify-self:start}.feat{grid-template-columns:1fr}.btns .btn{width:100%}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.cvmenu{order:3;position:relative}.cvmenu summary{list-style:none;cursor:pointer}.cvmenu summary::-webkit-details-marker{display:none}.cvlist{position:absolute;right:0;top:calc(100% + 8px);min-width:190px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;z-index:20}.cvlist a{display:block;padding:10px 14px;border-radius:8px;text-decoration:none;font-size:14px}.cvlist a:hover{background:var(--line)}
+@media (max-width:760px){.cvmenu{order:2}}
 </style>
 </head>
 <body>
 <nav>
 <a class="logo" href="#home">UTHMAN<span>.</span></a>
 <div class="links"><a href="#about">About</a><a href="#services">Services</a><a href="#skills">Skills</a><a href="#research">Research</a><a href="#industry">Industry</a><a href="#publications">Publications</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a></div>
-<a class="cv" href="Awowole_Uthman_CV.pdf" target="_blank" rel="noopener">My CV ↗</a>
+<details class="cvmenu"><summary class="cv">My CV ▾</summary><div class="cvlist"><a href="Awowole_Uthman_Research_CV.pdf" target="_blank" rel="noopener">Research CV ↗</a><a href="Awowole_Uthman_Industry_CV.pdf" target="_blank" rel="noopener">Industry CV ↗</a></div></details>
 </nav>
 <main>
 <section id="home" class="hero" style="border:0">
